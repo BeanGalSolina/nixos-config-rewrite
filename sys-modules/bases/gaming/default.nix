@@ -6,13 +6,16 @@
    imports = [
       "${sys-modules}/virtualization"
       "${sys-modules}/programs/r2modman"
-      "${sys-modules}/programs/lutris"
       "${sys-modules}/programs/steam"
       "${sys-modules}/bases/gui"
       "${sys-modules}/bases/tty"
    ];
 
    services.udev.packages = with pkgs; [ game-devices-udev-rules ];
+
+  environment.systemPackages = with pkgs; [
+    lumafly
+  ];
 
    networking.firewall = {
       allowedTCPPorts = [

@@ -221,12 +221,12 @@ in {
 						hash = "sha256-FN0zT2ewALElGbvKSveU5QFDHEI1qv6cRxRJGQJVaUw=";
 						fixedExtid = "keepassxc-browser@keepassxc.org";
 					})
-					(buildFirefoxAddon {
-						name = "ublock";
-						version = "1.76.4";
-						url = "https://github.com/gorhill/uBlock/releases/download/1.76.4/uBlock0_1.76.4.firefox.signed.xpi";
-						hash = "sha256-ZtDj8hzjsysbwKk5m5PLLJqlmO8YgF2SEYx29m4mbB4=";
-					})
+					#(buildFirefoxAddon {
+					#	name = "ublock";
+					#	version = "1.76.4";
+					#	url = "https://github.com/gorhill/uBlock/releases/download/1.76.4/uBlock0_1.76.4.firefox.signed.xpi";
+					#	hash = "sha256-ZtDj8hzjsysbwKk5m5PLLJqlmO8YgF2SEYx29m4mbB4=";
+					#})
 					(buildFirefoxAddon {
 						name = "indiewikibuddy";
 						version = "4.6.1";
@@ -244,6 +244,12 @@ in {
 						version = "6.1.7";
 						url = "https://github.com/ajayyy/SponsorBlock/releases/download/6.1.7/FirefoxSignedInstaller.xpi";
 						hash = "sha256-pQeLr7O2SWpHkNufLu61gVoD99JslRg29eJNn10bk60=";
+					})
+					(buildFirefoxAddon {
+						name = "consentomatic";
+						version = "1.1.5";
+						url = "https://github.com/cavi-au/Consent-O-Matic/releases/download/v1.1.5/consent-o-matic-v1.1.5-unpacked-release-firefox.zip";
+						hash = "sha256-YvADRNeQ1nn8Y55N0QKx/Z8pwDXfb0aJVbM3QO+vIQY=";
 					})
 				];
 			};

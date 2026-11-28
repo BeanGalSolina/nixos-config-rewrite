@@ -2,7 +2,7 @@
 	pkgs,
 	...
 }: {
-	environment.systemPackages = let
+	home.packages = let
 		script = pkgs.writeShellApplication {
 			name = "lutris";
 			runtimeInputs = [ pkgs.findutils ];

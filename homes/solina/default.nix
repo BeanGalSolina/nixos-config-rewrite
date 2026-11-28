@@ -18,6 +18,7 @@
 		"${userParams.solina.home-modules}/C"
 		"${userParams.solina.home-modules}/rust"
 	] ++ (if isGui || isGaming then [
+		"${userParams.solina.home-modules}/gui/pipewire"
 		"${userParams.solina.home-modules}/gui/fonts"
 		"${userParams.solina.home-modules}/gui/mimeapps"
 		"${userParams.solina.home-modules}/gui/niri"
@@ -34,6 +35,8 @@
 	] else []) ++ (if isGaming then [
 		"${userParams.solina.home-modules}/gaming/prismlauncher"
 		"${userParams.solina.home-modules}/gaming/viaproxy"
+		"${userParams.solina.home-modules}/gaming/modding"
+		"${userParams.solina.home-modules}/gaming/lutris"
 	] else []);
 }
 

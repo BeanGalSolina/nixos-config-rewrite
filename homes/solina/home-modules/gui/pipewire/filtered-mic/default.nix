@@ -1,9 +1,10 @@
 {
 	pkgs,
 	...
-}: {
-	services.pipewire.extraLadspaPackages = [ pkgs.lsp-plugins pkgs.rnnoise-plugin ];
-	services.pipewire.extraConfig.pipewire."99-filtered-mic" = {
+}: let
+	json = pkgs.formats.json { };
+in {
+	xdg.configFile."pipewire/pipewire.conf.d/99-filtered-mic.conf".source = json.generate "99-filtered-mic.conf" {
 		"context.modules" = [
 			{
 				name = "libpipewire-module-filter-chain";
@@ -15,7 +16,7 @@
 							{
 								type = "ladspa";
 								name = "rnnoise";
-								plugin = "librnnoise_ladspa";
+								plugin = "${pkgs.rnnoise-plugin}/lib/ladspa/librnnoise_ladspa.so";
 								label = "noise_suppressor_mono";
 								control = {
 									"VAD Threshold (%)" = 50.0;
@@ -26,7 +27,7 @@
 							{
 								type = "ladspa";
 								name = "gain";
-								plugin = "lsp-plugins-ladspa";
+								plugin = "${pkgs.lsp-plugins}/lib/ladspa/lsp-plugins-ladspa.so";
 								label = "http://lsp-plug.in/plugins/ladspa/filter_mono";
 								control = {
 									"Gain (G)" = 14.0;
