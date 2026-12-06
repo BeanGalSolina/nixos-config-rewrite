@@ -19,6 +19,7 @@
 		"${userParams.solina.home-modules}/rust"
 	] ++ (if isGui || isGaming then [
 		"${userParams.solina.home-modules}/gui/pipewire"
+		"${userParams.solina.home-modules}/gui/tts"
 		"${userParams.solina.home-modules}/gui/fonts"
 		"${userParams.solina.home-modules}/gui/mimeapps"
 		"${userParams.solina.home-modules}/gui/niri"

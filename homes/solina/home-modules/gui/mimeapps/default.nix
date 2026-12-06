@@ -11,6 +11,7 @@
 		gthumb
 		yazi
 		filezilla
+		kdePackages.dolphin
 	];
 
 	noinstall = with pkgs; [
