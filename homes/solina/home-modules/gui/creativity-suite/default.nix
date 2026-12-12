@@ -22,7 +22,11 @@
 	];
 
 	homeModules.altInstances."New" = with pkgs; [
-		blockbench
+		(blockbench.override {
+			electron = electron_40.overrideAttrs (old: {
+				meta = old.meta // { knownVulnerabilities = []; };
+			});
+		})
 	];
 }
 
