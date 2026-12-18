@@ -17,6 +17,7 @@
 		"${userParams.solina.home-modules}/jdks"
 		"${userParams.solina.home-modules}/C"
 		"${userParams.solina.home-modules}/rust"
+		"${userParams.solina.home-modules}/evil"
 	] ++ (if isGui || isGaming then [
 		"${userParams.solina.home-modules}/gui/pipewire"
 		"${userParams.solina.home-modules}/gui/tts"
