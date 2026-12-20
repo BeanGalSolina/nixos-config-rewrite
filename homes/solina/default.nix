@@ -18,6 +18,7 @@
 		"${userParams.solina.home-modules}/C"
 		"${userParams.solina.home-modules}/rust"
 		"${userParams.solina.home-modules}/evil"
+		"${userParams.solina.home-modules}/analysis"
 	] ++ (if isGui || isGaming then [
 		"${userParams.solina.home-modules}/gui/pipewire"
 		"${userParams.solina.home-modules}/gui/tts"
