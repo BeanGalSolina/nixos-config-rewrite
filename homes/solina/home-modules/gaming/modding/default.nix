@@ -9,12 +9,8 @@
 
 	] ++ [
 		cogfly
-		temurin-jre-bin-25
-		util-linux
-		coreutils
 		xdg-utils
 		file
-		bash
 	];
 }
 

@@ -2,6 +2,10 @@
 	...
 }: {
 	networking = {
+		dhcpcd.extraConfig = ''
+			nooption domain_name_servers
+		'';
+
 		wireless = {
 			enable = true;
 			userControlled = true;
@@ -33,7 +37,8 @@
 		enable = true;
 		settings = {
 			Resolve = {
-				DNS = [ "2606:4700:4700::1111,2606:4700:4700::1001" "1.1.1.1" "1.0.0.1" "100.100.100.100" ];
+				DNS = [ "2606:4700:4700::1111" "2606:4700:4700::1001" "1.1.1.1" "1.0.0.1" "100.100.100.100" ];
+				DNSOverTLS = true;
 				Domains = [ "kamori-ghoul.ts.net" ];
 			};
 		};

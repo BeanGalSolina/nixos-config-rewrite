@@ -168,11 +168,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795825256,
-        "narHash": "sha256-Fh55EaNE8L2VbCWG+auHCEMFgeUKzlKyBSkW/oMQWIM=",
+        "lastModified": 1797976142,
+        "narHash": "sha256-DP6lCPNxnatCkx3aYUnNMNnVvJ0iJDmS8/G/+D8dWW0=",
         "owner": "Hy4ri",
         "repo": "fluxer-flake",
-        "rev": "1a25e7b8558af4a191b9efd8bfa6f9334f04cfaa",
+        "rev": "0aadacd0e1e7079384b6ca2b8a07c314002ec5ee",
         "type": "github"
       },
       "original": {

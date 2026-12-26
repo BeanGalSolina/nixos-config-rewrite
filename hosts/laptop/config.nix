@@ -11,12 +11,12 @@
 	{device = "/swapfile"; size=16384;}
    ];
 
+   home-manager.users.solina.xdg.configFile."niri/display.kdl".source = ./niri-display.kdl;
+   
    system.stateVersion = "23.05";
    networking.hostName = "NixOS-Laptop";
 
    environment.systemPackages = with pkgs; [
-      (jdk21.override {enableJavaFX = true;})
-
       coreutils-full
       git
       fastfetch
