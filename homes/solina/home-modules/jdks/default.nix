@@ -37,6 +37,7 @@ in {
 	home.packages = with pkgs; [
 		maven
 		jdk25
+		jbang
 	];
 
 
