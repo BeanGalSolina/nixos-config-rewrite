@@ -5,12 +5,10 @@ Services.obs.addObserver({
 		if (!subject.location.href.startsWith("about:preferences")) return;
 
 		const observer = new subject.MutationObserver(() => {
-			let promo = subject.document.querySelector("moz-promo#isDefaultPane");
+			let promo = subject.document.querySelector("moz-promo#isDefaultPane p.message");
 
 			if (promo && promo.message) {
-				let message = promo.message;
-				promo.removeAttribute("data-l10n-id");
-				promo.message = message.replace("Good choice", "Good girl");
+				promo.innerText = promo.innerText + " Good girl.";
 				observer.disconnect();
 			}
 		});
