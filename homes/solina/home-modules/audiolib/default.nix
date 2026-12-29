@@ -8,6 +8,7 @@
 		sqlite
 		opustags
 		opus-tools
+		cdparanoia
 	];
 }
 
