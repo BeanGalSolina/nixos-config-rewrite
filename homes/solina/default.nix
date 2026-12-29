@@ -7,6 +7,7 @@
 	home.stateVersion = "25.05";
 	imports = [
 		"${userParams.solina.home-modules}/imagemagick"
+		"${userParams.solina.home-modules}/audiolib"
 		"${userParams.solina.home-modules}/useless-commands"
 		"${userParams.solina.home-modules}/utils"
 		"${userParams.solina.home-modules}/fastfetch"
