@@ -13,6 +13,7 @@
 		inkscape
 		blender
 		ffmpeg
+		drawio
 		krita
 
 		kdePackages.kolourpaint
