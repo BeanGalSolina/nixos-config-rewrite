@@ -7,6 +7,7 @@
 		beets
 		sqlite
 		opustags
+		playerctl
 		opus-tools
 		cdparanoia
 	];
